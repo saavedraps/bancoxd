@@ -1,0 +1,8 @@
+C:\Users\UCLAB118\Downloads\banco\banco\bin\Debug\banco.exe.config
+C:\Users\UCLAB118\Downloads\banco\banco\bin\Debug\banco.exe
+C:\Users\UCLAB118\Downloads\banco\banco\bin\Debug\banco.pdb
+C:\Users\UCLAB118\Downloads\banco\banco\obj\Debug\banco.csproj.AssemblyReference.cache
+C:\Users\UCLAB118\Downloads\banco\banco\obj\Debug\banco.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB118\Downloads\banco\banco\obj\Debug\banco.exe
+C:\Users\UCLAB118\Downloads\banco\banco\obj\Debug\banco.pdb
+C:\Users\UCLAB118\Downloads\banco\banco\obj\Debug\banco.exe.config
